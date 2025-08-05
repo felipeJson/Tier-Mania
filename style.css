@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&display=swap');
+
+body,html {
+      font-family: "Mochiy Pop One", sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .tier-container {
+      width: 1400px;
+      margin: auto;
+    }
+
+    header{
+      display: flex;
+      align-items: center;
+      width: 100%;
+      height: 70px;
+      background-color: white;
+      box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.192);
+    }
+
+    .logoHeader{
+      /* display: flex; */
+      width: 50px;
+      height: 50px;
+      cursor: default;
+      margin-left: 10px;
+    }
+
+    .logoTitle{
+      font-size: 30px;
+      margin-left: 10px;
+      color: rgb(48, 48, 48);
+      cursor: default;
+    }
+
+    .tier {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+      padding: 10px;
+      /* border: 2px solid #cccccc; */
+      background-color: #fff;
+      box-shadow: rgba(0, 0, 0, 0.082) 0px 10px 20px, rgba(0, 0, 0, 0.103) 0px 6px 6px;
+    }
+
+    .tier-label {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100px;
+      height: 100px;
+      font-weight: bold;
+      text-align: center;
+      margin-right: 10px;
+      font-size: 30px;
+      font-family: Poppins;
+    }
+
+    .tier-dropzone {
+      flex-wrap: wrap;
+      min-height: 80px;
+      border: 2px dashed #ccc;
+      padding: 5px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      width: 100%;
+    }
+
+    img {
+      height: 70px;
+      cursor: grab;
+    }
+
+    .descInfos{
+      color: gray;
+    }
+
+    footer{
+      margin-top: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 70px;
+      background-color: white;
+      box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.192);
+      color: rgb(165, 165, 165);
+      font-family: poppins;
+      font-weight: 500;
+      font-style: italic;
+    }
+
+    .subContainer{
+      /* background-color: blue; */
+      width: 100%;
+      height: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .finishBtn{
+      position: absolute;
+      right: 10px;
+      width: 150px;
+      height: 40px;
+      background-color: #2a98ff;
+      border: none;
+      border-radius: 5px;
+      font-family: "Mochiy Pop One", sans-serif;
+      font-size: 19px;
+      color: white;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .finishBtn:hover{
+      background-color: rgb(31, 123, 209);
+    }
+
+    .backgroundResultado{
+      width: 100%;
+      height: 100%;
+      background-color: rgba(29, 29, 29, 0.226);
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 5;
+      display: none;
+    }
+
+    .resultadoContainer{
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      /* justify-content: center; */
+      position: absolute;
+      width: 700px;
+      height: 480px;
+      background-color: rgb(255, 255, 255);
+      top: 100px;
+      border-radius: 12px;
+      box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.11);
+      z-index: 10;
+    }
+
+    .exitBtn{
+      width: 50px;
+      height: 50px;
+      right: 20px;
+      top: 20px;
+      position: absolute;
+    }
+
+    .resultadoTitle{
+      font-size: 25px;
+    }
+
+    .groupRanks{
+      /* background-color: rebeccapurple; */
+      width: 90%;
+      height: 360px;
+    }
+
+    .boxRank{
+      width: 100%;
+      height: 72px;
+      /* background-color: aqua; */
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    .iconRank{
+      width: 60px;
+      height: 60px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      /* background-color: #ff7f7f; */
+      margin-left: 10px;
+      font-size: 25px;
+    }
+
+    .barraResultado{
+      height: 60px;
+      background-color: #ff7f7f;
+      width: 100%;
+      max-width: 550px;
+      margin-left: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .txt1Resultado {
+      position: absolute;
+      top: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+    } 
+
+    .txt2Resultado{
+      position: absolute;
+      top: 35px;
+      color: rgb(48, 48, 48);
+      left: 50%;
+      transform: translateX(-50%);
+    }

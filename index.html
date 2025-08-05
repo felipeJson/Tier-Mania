@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TierMania</title>
+  <link rel="icon" href="img/TierMania.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="backgroundResultado" id="backgroundResultado"></div>
+
+  <header>
+
+    <img src="img/TierMania2.png" class="logoHeader" alt="">
+
+    <p class="logoTitle">TierMania</p>
+
+
+
+  </header>
+  
+
+
+  <div class="resultadoContainer" id="resultadoContainer">
+
+    <img class="exitBtn" onclick="closeResultados()" src="img/exitButton.png" alt="">
+    <p class="resultadoTitle">Resultado:</p>
+
+    <div class="groupRanks">
+      <div class="boxRank">
+        <div class="iconRank" style="background-color: #ff7f7f;">S</div>
+        <div class="barraResultado"  style="background-color: #ff7f7f;" id="barraResultado1">
+        </div>
+        <div class="txt1Resultado" id="txt1Resultado1">100.00%</div>
+        <div class="txt2Resultado" id="txt2Resultado1">5 desenhos</div>
+      </div>
+
+      <div class="boxRank">
+        <div class="iconRank" style="background-color: #ffbf7f;">A</div>
+        <div class="barraResultado" style="background-color: #ffbf7f;" id="barraResultado2">
+
+        </div>
+        
+        <div class="txt1Resultado" id="txt1Resultado2">100.00%</div>
+        <div class="txt2Resultado" id="txt2Resultado2">5 desenhos</div>
+      </div>
+
+      <div class="boxRank">
+        <div class="iconRank" style="background-color: #ffdf7f;">B</div>
+        <div class="barraResultado" style="background-color: #ffdf7f;" id="barraResultado3">
+        </div>
+        <div class="txt1Resultado" id="txt1Resultado3">100.00%</div>
+        <div class="txt2Resultado" id="txt2Resultado3">5 desenhos</div>
+      </div>
+
+      <div class="boxRank">
+        <div class="iconRank" style="background-color: #ffff7f;">C</div>
+        <div class="barraResultado" style="background-color: #ffff7f;" id="barraResultado4">
+        </div>
+        <div class="txt1Resultado" id="txt1Resultado4">100.00%</div>
+        <div class="txt2Resultado" id="txt2Resultado4">5 desenhos</div>
+      </div>
+
+      <div class="boxRank">
+        <div class="iconRank" style="background-color: #bfff7f;">D</div>
+        <div class="barraResultado" style="background-color: #bfff7f;" id="barraResultado5">
+        </div>
+        <div class="txt1Resultado" id="txt1Resultado5">100.00%</div>
+        <div class="txt2Resultado" id="txt2Resultado5">5 desenhos</div>
+      </div>
+
+      
+
+
+    </div>
+ 
+  </div>
+
+  <h1>Tema: Desenhos da infância</h1>
+
+  <div class="tier-container">
+    <div class="tier">
+      <div class="tier-label" style="background-color: #ff7f7f;">S</div>
+      <div id="tier-s" class="tier-dropzone" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    </div>
+    <div class="tier">
+      <div class="tier-label" style="background-color: #ffbf7f;">A</div>
+      <div id="tier-a" class="tier-dropzone" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    </div>
+    <div class="tier">
+      <div class="tier-label" style="background-color: #ffdf7f;">B</div>
+      <div id="tier-b" class="tier-dropzone" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    </div>
+    <div class="tier">
+      <div class="tier-label" style="background-color: #ffff7f;">C</div>
+      <div id="tier-c" class="tier-dropzone" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    </div>
+    <div class="tier">
+      <div class="tier-label" style="background-color: #bfff7f;">D</div>
+      <div id="tier-d" class="tier-dropzone" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    </div>
+
+    <div class="subContainer">
+    <p class="descInfos">Arraste os desenhos para o nível desejado:</p>
+
+    <button class="finishBtn" onclick="openResultados()">Concluir</button>
+    </div>
+  </div>
+
+
+
+
+  <h2>Desenhos Disponíveis</h2>
+  <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; width: 80%;">
+    <img id="dora" src="img/Dora a aventureira.png" draggable="true" ondragstart="drag(event)" alt="Dora Aventurinha" />
+    <img id="patCanina" src="img/Patrulha Canina.png" draggable="true" ondragstart="drag(event)" alt="Patrulha Canina" />
+    <img id="bobEsponja" src="img/Bob Esponja.png" draggable="true" ondragstart="drag(event)" alt="Bob Esponja" />
+    <img id="panteraRosa" src="img/Pantera cor de Rosa.png" draggable="true" ondragstart="drag(event)" alt="Pantera rosada" />
+    <img id="winx" src="img/Clube das winxs.png" draggable="true" ondragstart="drag(event)" alt="Clube dos winx" />
+    <img id="scooby" src="img/Scooby Doo.png" draggable="true" ondragstart="drag(event)" alt="Scooby" />
+    <img id="superChoque" src="img/Super choque.png" draggable="true" ondragstart="drag(event)" alt="Super Choque" />
+    <img id="backyardigans" src="img/Os Backyardigans.png" draggable="true" ondragstart="drag(event)" alt="Backyadiga" />
+    <img id="doki" src="img/Doki.png" draggable="true" ondragstart="drag(event)" alt="Doki" />
+    <img id="hrAventura" src="img/Hora de Aventura.png" draggable="true" ondragstart="drag(event)" alt="Hora de Aventura" />
+    <img id="Pica Pau" src="img/Pica Pau.png" draggable="true" ondragstart="drag(event)" alt="Pica Pau" />
+    <img id="monica" src="img/Turma da monica.png" draggable="true" ondragstart="drag(event)" alt=" Turma da Monica" />
+    <img id="Phineas" src="img/Phineas e Ferbs.png" draggable="true" ondragstart="drag(event)" alt="Phineas e Ferbs" />
+    <img id="jovens titas" src="img/Jovens Titas.png" draggable="true" ondragstart="drag(event)" alt="Jovens Titas" />
+    <img id="apenas um show " src="img/Apenas um show.png" draggable="true" ondragstart="drag(event)" alt="Apenas um show" />
+    <img id="ben10" src="img/Ben10.png" draggable="true" ondragstart="drag(event)" alt="ben 10" />
+    <img id="coragem " src="img/Coragem.png" draggable="true" ondragstart="drag(event)" alt=" coragem" />
+    <img id="curioso  " src="img/George o curioso.png" draggable="true" ondragstart="drag(event)" alt="curioso" />
+    <img id="falls  " src="img/Gravity Falls.png" draggable="true" ondragstart="drag(event)" alt="falls" />
+    <img id=" gumball " src="img/Gumball.png" draggable="true" ondragstart="drag(event)" alt="gumball" />
+    <img id="historietas  " src="img/Historietas.png" draggable="true" ondragstart="drag(event)" alt=" historietas" />
+    <img id="aranha  " src="img/Homem-Aranha.png" draggable="true" ondragstart="drag(event)" alt="aranha" />
+    <img id="jorel  " src="img/Irmao do Jorel.png" draggable="true" ondragstart="drag(event)" alt="Jorel" />
+    <img id="bravo  " src="img/Jhonny Bravo.png" draggable="true" ondragstart="drag(event)" alt="Bravo " />
+    <img id="Kim  " src="img/Kim Possible.png" draggable="true" ondragstart="drag(event)" alt="Possible " />
+    <img id="Dexter " src="img/Laboratório de Dexter.png" draggable="true" ondragstart="drag(event)" alt="Dexter " />
+    <img id="Tunes " src="img/Looney Tunes.png" draggable="true" ondragstart="drag(event)" alt="Tunes " />
+    <img id="Poderosinhas  " src="img/Meninas Super Poderosas.png" draggable="true" ondragstart="drag(event)" alt="Poderosas " />
+    <img id="amigão  " src="img/Meu amigaozão.png" draggable="true" ondragstart="drag(event)" alt="meu amigão" />
+    <img id=" peixonauta " src="img/Peixonauta.png" draggable="true" ondragstart="drag(event)" alt="Peixonauta " />
+    <img id="magicos  " src="img/Padrinhos Magicos.png" draggable="true" ondragstart="drag(event)" alt="Magicos " />
+    <img id="universe " src="img/Steven universe.png" draggable="true" ondragstart="drag(event)" alt="Universe" />
+    <img id="fofos " src="img/Super Fofos.png" draggable="true" ondragstart="drag(event)" alt="fofos " />
+    <img id="flintones  " src="img/The Flinstones.png" draggable="true" ondragstart="drag(event)" alt=" flinstones" />
+    <img id="tom e jerry  " src="img/Tom and Jerry.png" draggable="true" ondragstart="drag(event)" alt=" Tom e Jerry" />
+  </div>
+
+  <footer>
+
+  <p> Copyright © 2025 TierMania </p>
+ 
+      
+  </footer>
+
+  
+<script>
+  function allowDrop(ev) {
+    ev.preventDefault();
+  }
+
+  function drag(ev) {
+    ev.dataTransfer.setData("text", ev.target.id);
+  }
+
+  function drop(ev) {
+    ev.preventDefault();
+    const data = ev.dataTransfer.getData("text");
+    const draggedElement = document.getElementById(data);
+    if (ev.target.classList.contains("tier-dropzone")) {
+      ev.target.appendChild(draggedElement);
+    } else if (ev.target.tagName === "IMG") {
+      ev.target.parentElement.appendChild(draggedElement);
+    }
+  }
+
+  const finishBtn = document.querySelector(".finishBtn");
+
+  finishBtn.addEventListener("click", () => {
+    const tiers = ["s", "a", "b", "c", "d"];
+    const totalPorTier = {};
+    let totalGeral = 0;
+
+    
+    tiers.forEach(tier => {
+      const container = document.getElementById("tier-" + tier);
+      const count = container.querySelectorAll("img").length;
+      totalPorTier[tier.toUpperCase()] = count;
+      totalGeral += count;
+    });
+
+    
+    tiers.forEach((tier, index) => {
+      const label = tier.toUpperCase();
+      const quantidade = totalPorTier[label];
+      const porcentagem = totalGeral > 0 ? ((quantidade / totalGeral) * 100).toFixed(2) : "0.00";
+
+      const txtPercent = document.getElementById(`txt1Resultado${index + 1}`);
+      const txtTotal = document.getElementById(`txt2Resultado${index + 1}`);
+      const barraResultado = document.getElementById(`barraResultado${index + 1}`);
+
+      if (txtPercent && txtTotal && barraResultado) {
+        txtPercent.textContent = `${porcentagem}%`;
+        txtTotal.textContent = `${quantidade} desenho${quantidade !== 1 ? "s" : ""}`;
+        barraResultado.style.width = `${porcentagem}%`;
+      }
+    });
+  });
+
+  function closeResultados(){
+    document.getElementById('resultadoContainer').style.display="none"
+    document.getElementById('backgroundResultado').style.display="none"
+  }
+
+  function openResultados(){
+  document.getElementById('resultadoContainer').style.display="flex"
+  document.getElementById('backgroundResultado').style.display="flex"
+  }
+
+</script>
+
+
+</body>
+</html>
